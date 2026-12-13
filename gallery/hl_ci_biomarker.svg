@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="166" viewBox="0 0 780 166" role="img">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="Helvetica, Arial, sans-serif">Hodges-Lehmann shift: biomarker</text>
+<line x1="223.93" y1="64.00" x2="223.93" y2="100.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="223.93" y="126.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-4</text>
+<line x1="333.01" y1="64.00" x2="333.01" y2="100.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="333.01" y="126.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-3</text>
+<line x1="442.09" y1="64.00" x2="442.09" y2="100.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="442.09" y="126.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-2</text>
+<line x1="551.17" y1="64.00" x2="551.17" y2="100.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="551.17" y="126.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-1</text>
+<line x1="660.26" y1="64.00" x2="660.26" y2="100.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="660.26" y="126.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">0</text>
+<line x1="196.00" y1="100.00" x2="710.00" y2="100.00" stroke="#1f2933" stroke-width="1.20"/>
+<text x="453.00" y="148.00" font-size="12.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Hodges-Lehmann shift (95% CI)</text>
+<line x1="660.26" y1="62.00" x2="660.26" y2="100.00" stroke="#52606d" stroke-width="1.20" stroke-dasharray="5,4"/>
+<text x="178.00" y="80.00" font-size="12.00" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="Helvetica, Arial, sans-serif">control - treatment</text>
+<line x1="245.74" y1="76.00" x2="638.44" y2="76.00" stroke="#3b6ea5" stroke-width="2.00"/>
+<line x1="245.74" y1="69.00" x2="245.74" y2="83.00" stroke="#3b6ea5" stroke-width="2.00"/>
+<line x1="638.44" y1="69.00" x2="638.44" y2="83.00" stroke="#3b6ea5" stroke-width="2.00"/>
+<circle cx="442.09" cy="76.00" r="4.20" fill="#3b6ea5" stroke="none" stroke-width="1.00"/>
+<text x="442.09" y="64.00" font-size="10.00" fill="#3b6ea5" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-2</text>
+</svg>

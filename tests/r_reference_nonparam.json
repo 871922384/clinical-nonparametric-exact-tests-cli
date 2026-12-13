@@ -1,0 +1,86 @@
+{
+  "r_version": "R version 4.6.1 (2026-06-24)",
+  "mann_whitney": {
+    "exact": {
+      "statistic": 37,
+      "p_value": 0.0449019952990878,
+      "estimate": -2,
+      "conf_int": [-3.8, -0.2]
+    },
+    "asym_correct": {
+      "statistic": 37,
+      "p_value": 0.0463865932813986,
+      "estimate": -1.99999263062721,
+      "conf_int": [-3.800064563264, -0.199953629189529]
+    },
+    "asym_nocorrect": {
+      "statistic": 37,
+      "p_value": 0.043308142810792
+    }
+  },
+  "wilcoxon": {
+    "exact": {
+      "statistic": 120,
+      "p_value": 6.103515625e-05,
+      "estimate": 8,
+      "conf_int": [5.5, 10.5]
+    },
+    "asym_correct": {
+      "statistic": 120,
+      "p_value": 0.000726513880057844
+    }
+  },
+  "kruskal": {
+    "statistic": 8.00656485069525,
+    "df": 2,
+    "p_value": 0.0182556177327603
+  },
+  "friedman": {
+    "statistic": 14.7551020408163,
+    "df": 3,
+    "p_value": 0.00203835391870181
+  },
+  "fisher": {
+    "p_value": 0.0299731228523798,
+    "odds_ratio": 0.0961195039714159,
+    "conf_int": [0.00634813407713212, 0.840561973671103],
+    "conditional_mle": 0.0961195039714159,
+    "conditional_mle_hp": 0.0961261268479538,
+    "table": [
+      [2, 8],
+      [9, 3]
+    ]
+  },
+  "trend": {
+    "statistic": 9.6,
+    "p_value": 0.00194577369373915
+  },
+  "spearman": {
+    "rho": 0.538461538461539,
+    "S": 132,
+    "p_value": 0.0749022866724823
+  },
+  "kendall": {
+    "tau": 0.363636363636364,
+    "T": 45,
+    "p_value": 0.115950877825878
+  },
+  "inputs": {
+    "mw_x": [1.2, 1.9, 2.4, 2.8, 3.1, 3.6, 4.2, 4.7, 5.3, 5.9, 6.4, 7.1],
+    "mw_y": [2.6, 3.3, 3.9, 4.4, 5, 5.6, 6.2, 6.9, 7.5, 8.1, 8.8, 9.6],
+    "paired_diff": [7, 8, 6, 10, 11, 5, 9, 12, 4, 13, 3, 14, 2, 15, 1],
+    "kruskal_group": ["standard", "standard", "standard", "standard", "standard", "standard", "standard", "standard", "standard", "standard", "enhanced", "enhanced", "enhanced", "enhanced", "enhanced", "enhanced", "enhanced", "enhanced", "enhanced", "enhanced", "intensive", "intensive", "intensive", "intensive", "intensive", "intensive", "intensive", "intensive", "intensive", "intensive"],
+    "kruskal_value": [3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 1, 2, 2, 3, 3, 3, 4, 4, 5, 6],
+    "friedman_subject": ["S01", "S01", "S01", "S01", "S02", "S02", "S02", "S02", "S03", "S03", "S03", "S03", "S04", "S04", "S04", "S04", "S05", "S05", "S05", "S05"],
+    "friedman_condition": ["baseline", "week4", "week8", "week12", "baseline", "week4", "week8", "week12", "baseline", "week4", "week8", "week12", "baseline", "week4", "week8", "week12", "baseline", "week4", "week8", "week12"],
+    "friedman_score": [9, 7, 5, 6, 8, 6, 4, 5, 7, 5, 3, 4, 8, 7, 5, 5, 9, 8, 6, 7],
+    "fisher_table": [
+      [2, 8],
+      [9, 3]
+    ],
+    "trend_events": [3, 6, 9, 12],
+    "trend_totals": [20, 20, 20, 20],
+    "cor_x": [1.2, 1.9, 2.4, 2.8, 3.1, 3.6, 4.2, 4.7, 5.3, 5.9, 6.4, 7.1],
+    "cor_y": [21, 11, 18, 15, 23, 14, 27, 28, 26, 22, 17, 31]
+  }
+}

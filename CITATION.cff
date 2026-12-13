@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite it as below."
+type: software
+title: "clinical-nonparam: nonparametric and exact clinical biostatistics tests"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/871922384/clinical-nonparametric-exact-tests-cli"
+url: "https://jikeyan.cn/en/tools/"
+abstract: >-
+  A zero-dependency Python CLI and library for nonparametric and exact clinical
+  biostatistics: Wilcoxon-Mann-Whitney with Hodges-Lehmann shift, paired
+  Wilcoxon signed-rank with Walsh pseudomedian, Kruskal-Wallis with Dunn
+  post-hoc, Friedman with Conover/Nemenyi post-hoc, Fisher exact tests,
+  Cochran-Armitage trend, Cochran's Q, Clopper-Pearson intervals, and
+  Spearman/Kendall rank correlation. All statistics are verified against
+  R 4.6.1 to better than 1e-10.
+authors:
+  - name: "clinical-nonparam contributors"
+keywords:
+  - biostatistics
+  - nonparametric
+  - exact tests
+  - Hodges-Lehmann
+  - effect size
+  - clinical research

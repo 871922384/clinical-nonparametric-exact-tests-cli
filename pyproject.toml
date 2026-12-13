@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-nonparametric-exact-tests-cli"
+version = "1.0.0"
+description = "Nonparametric and exact clinical biostatistics tests with rank-based effect sizes and Hodges-Lehmann confidence intervals."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "clinical-nonparam contributors" }]
+keywords = [
+  "biostatistics",
+  "nonparametric",
+  "wilcoxon",
+  "mann-whitney",
+  "kruskal-wallis",
+  "friedman",
+  "fisher-exact",
+  "hodges-lehmann",
+  "effect-size",
+  "clinical-research",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.scripts]
+clinical-nonparam = "clinical_nonparam_cli.cli:main"
+
+[project.urls]
+Homepage = "https://jikeyan.cn/en/tools/"
+Documentation = "https://github.com/871922384/clinical-nonparametric-exact-tests-cli#readme"
+Repository = "https://github.com/871922384/clinical-nonparametric-exact-tests-cli"
+Changelog = "https://github.com/871922384/clinical-nonparametric-exact-tests-cli/releases"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

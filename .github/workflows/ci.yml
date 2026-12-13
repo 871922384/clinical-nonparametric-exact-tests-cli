@@ -1,0 +1,121 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package
+        run: python -m pip install --upgrade pip && python -m pip install .
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+  gallery:
+    name: gallery determinism
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: python -m pip install .
+      - name: Rebuild gallery
+        run: bash scripts/build_gallery.sh
+      - name: Assert byte-identical gallery
+        run: git diff --exit-code -- gallery
+
+  wheel:
+    name: wheel build and smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build wheel
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build --wheel
+      - name: Install into a fresh virtual environment
+        run: |
+          python -m venv /tmp/venv
+          /tmp/venv/bin/python -m pip install --upgrade pip
+          /tmp/venv/bin/python -m pip install dist/*.whl
+      - name: Smoke assertions
+        run: |
+          set -euo pipefail
+          /tmp/venv/bin/clinical-nonparam --version | grep -Fx "1.0.0"
+          /tmp/venv/bin/clinical-nonparam engines > /tmp/engines.json
+          /tmp/venv/bin/python - <<'PY'
+          import json
+          data = json.load(open("/tmp/engines.json"))
+          names = {e["name"] for e in data["engines"]}
+          assert names == {
+              "mann-whitney", "wilcoxon-paired", "kruskal", "friedman",
+              "exact-categorical", "plot-comparison", "plot-hl-ci",
+          }, names
+          PY
+          /tmp/venv/bin/clinical-nonparam mann-whitney \
+            --input examples/biomarker_two_group.csv \
+            --group group --outcome biomarker_ng_ml --exact --json > /tmp/mw.json
+          /tmp/venv/bin/python - <<'PY'
+          import json
+          mw = json.load(open("/tmp/mw.json"))
+          assert abs(mw["p_value"] - 0.0449019952990878) < 1e-12
+          assert abs(mw["estimate"] - (-2.0)) < 1e-12
+          assert mw["exact"] is True
+          PY
+          /tmp/venv/bin/clinical-nonparam exact-categorical --test fisher \
+            --table "8,2;3,9" --json > /tmp/fisher.json
+          /tmp/venv/bin/python - <<'PY'
+          import json
+          f = json.load(open("/tmp/fisher.json"))
+          assert abs(f["p_value"] - 0.0299731228523798) < 1e-12
+          PY
+          /tmp/venv/bin/clinical-nonparam plot-comparison \
+            --input examples/biomarker_two_group.csv \
+            --group group --outcome biomarker_ng_ml --out /tmp/plot.svg >/dev/null
+          /tmp/venv/bin/python - <<'PY'
+          import xml.etree.ElementTree as ET
+          ET.parse("/tmp/plot.svg")
+          PY
+
+  r-crosscheck:
+    name: R cross-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.6.1"
+      - name: Install jsonlite
+        run: Rscript -e 'install.packages("jsonlite", repos = "https://cloud.r-project.org")'
+      - name: Regenerate R reference
+        run: Rscript examples/r_cross_check.R --emit tests/r_reference_nonparam.json
+      - name: Install package
+        run: python -m pip install .
+      - name: Run R cross-check tests
+        run: python -m unittest tests.test_r_crosscheck -v
+      - name: Execute generated base-R scripts
+        run: python -m unittest tests.test_r_code_execution -v

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="258" viewBox="0 0 780 258" role="img">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="Helvetica, Arial, sans-serif">Pairwise Hodges-Lehmann shifts: length of stay</text>
+<line x1="245.74" y1="64.00" x2="245.74" y2="192.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="245.74" y="218.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-4</text>
+<line x1="364.18" y1="64.00" x2="364.18" y2="192.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="364.18" y="218.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-2</text>
+<line x1="482.61" y1="64.00" x2="482.61" y2="192.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="482.61" y="218.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">0</text>
+<line x1="601.04" y1="64.00" x2="601.04" y2="192.00" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="601.04" y="218.00" font-size="11.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">2</text>
+<line x1="196.00" y1="192.00" x2="710.00" y2="192.00" stroke="#1f2933" stroke-width="1.20"/>
+<text x="453.00" y="240.00" font-size="12.00" fill="#52606d" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">Hodges-Lehmann shift (95% CI)</text>
+<line x1="482.61" y1="62.00" x2="482.61" y2="192.00" stroke="#52606d" stroke-width="1.20" stroke-dasharray="5,4"/>
+<text x="178.00" y="80.00" font-size="12.00" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="Helvetica, Arial, sans-serif">enhanced - intensive</text>
+<line x1="482.61" y1="76.00" x2="660.26" y2="76.00" stroke="#3b6ea5" stroke-width="2.00"/>
+<line x1="482.61" y1="69.00" x2="482.61" y2="83.00" stroke="#3b6ea5" stroke-width="2.00"/>
+<line x1="660.26" y1="69.00" x2="660.26" y2="83.00" stroke="#3b6ea5" stroke-width="2.00"/>
+<circle cx="541.82" cy="76.00" r="4.20" fill="#3b6ea5" stroke="none" stroke-width="1.00"/>
+<text x="541.82" y="64.00" font-size="10.00" fill="#3b6ea5" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">1</text>
+<text x="178.00" y="126.00" font-size="12.00" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="Helvetica, Arial, sans-serif">enhanced - standard</text>
+<line x1="304.96" y1="122.00" x2="482.61" y2="122.00" stroke="#d1495b" stroke-width="2.00"/>
+<line x1="304.96" y1="115.00" x2="304.96" y2="129.00" stroke="#d1495b" stroke-width="2.00"/>
+<line x1="482.61" y1="115.00" x2="482.61" y2="129.00" stroke="#d1495b" stroke-width="2.00"/>
+<circle cx="423.39" cy="122.00" r="4.20" fill="#d1495b" stroke="none" stroke-width="1.00"/>
+<text x="423.39" y="110.00" font-size="10.00" fill="#d1495b" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-1</text>
+<text x="178.00" y="172.00" font-size="12.00" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="Helvetica, Arial, sans-serif">intensive - standard</text>
+<line x1="245.74" y1="168.00" x2="423.39" y2="168.00" stroke="#edae49" stroke-width="2.00"/>
+<line x1="245.74" y1="161.00" x2="245.74" y2="175.00" stroke="#edae49" stroke-width="2.00"/>
+<line x1="423.39" y1="161.00" x2="423.39" y2="175.00" stroke="#edae49" stroke-width="2.00"/>
+<circle cx="364.18" cy="168.00" r="4.20" fill="#edae49" stroke="none" stroke-width="1.00"/>
+<text x="364.18" y="156.00" font-size="10.00" fill="#edae49" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif">-2</text>
+</svg>
